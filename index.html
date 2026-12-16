@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patagonia Code: webs y apps</title>
+<meta name="claude:search" content="Landing page de una agencia que hace páginas web, tiendas online y apps de control de stock para negocios locales. Muestra servicios, ejemplos por rubro (ropa, gastronomía, ferretería, almacén, estética, profesionales), cómo se trabaja, planes y un botón de contacto por WhatsApp. Estilo de mapa con verde azulado y petróleo, con maquetas ilustradas de una tienda online y una app de stock.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--sea:light-dark(#cdeee8,#0f3a3d);--land:light-dark(#f7fbfa,#0a1f22);--ink:light-dark(#0c2a2f,#e6f4f2);--alert:light-dark(#d9442b,#ff8a70);
+--brown:light-dark(#0b4f57,#5fd3c6);--mag:#0a7d76;--card:light-dark(#ffffff,#10302f);--line:light-dark(#cfe3df,#1d4a4f);--soft:light-dark(#43605f,#a6c7c3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--land);color:var(--ink);font:17px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(28px,4vw,44px)}
+h3{font-size:20px;line-height:1.2}
+p{margin:0 0 1em;max-width:65ch}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--land);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
+.logo i{width:14px;height:14px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--mag);display:inline-block}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+nav .links a:hover{color:var(--brown)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--mag);color:#fff;font-weight:800;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+@media(max-width:700px){nav .links{display:none}}
+
+.hero{background:var(--sea);position:relative;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.hero p.lead{font-size:clamp(17px,1.8vw,20px)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.tag{display:inline-block;background:var(--land);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600;margin-bottom:18px}
+.hero svg{width:100%;height:auto;display:block}
+
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{font-size:16px;color:var(--soft);margin:0}
+.card ul{margin:10px 0 0;padding-left:18px;font-size:15px;color:var(--soft)}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--sea);display:grid;place-items:center;margin-bottom:14px;color:var(--brown)}
+.ico svg{width:24px;height:24px}
+
+.rubros{background:var(--land)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px}
+.tabs button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--land);border-color:var(--ink)}
+.rub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+@media(max-width:760px){.rub{grid-template-columns:minmax(0,1fr)}}
+.rub ul{padding-left:20px;margin:0 0 1em}
+.rub li{margin-bottom:6px}
+.pill{display:inline-block;color:var(--brown);font-weight:800;font-size:15px;margin-bottom:8px}
+.mock{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(12,42,47,.45)}
+.mock .bar{display:flex;gap:6px;padding:10px 12px;background:var(--sea)}
+.mock .bar i{width:10px;height:10px;border-radius:50%;background:var(--ink);opacity:.25}
+.mock .body{padding:18px}
+.mock table{width:100%;border-collapse:collapse;font-size:14px}
+.mock td,.mock th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+.mock th{color:var(--soft);font-weight:600}
+.low{color:var(--alert);font-weight:800}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.prod{border-radius:10px;padding:10px;background:var(--land);font-size:13px}
+.prod b{display:block;height:64px;border-radius:8px;margin-bottom:8px}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+
+.pasos{background:var(--ink);color:var(--land)}
+.pasos .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:28px;counter-reset:s}
+@media(max-width:860px){.pasos .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+@media(max-width:480px){.pasos .steps{grid-template-columns:minmax(0,1fr)}}
+.step{padding:0 18px 0 0;position:relative}
+.step .dot{width:22px;height:22px;border-radius:50%;background:var(--mag);border:4px solid var(--land);margin-bottom:14px;position:relative;z-index:1}
+.step:not(:last-child)::after{content:"";position:absolute;top:10px;left:22px;right:0;border-top:3px dashed var(--brown)}
+@media(max-width:860px){.step::after{display:none}}
+.step p{font-size:16px;opacity:.85}
+
+.planes .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.plan{display:flex;flex-direction:column}
+.plan.top{border:3px solid var(--mag)}
+.plan .lbl{color:var(--mag);font-weight:800;font-size:14px;min-height:1.4em}
+.plan ul{flex:1;margin-bottom:18px}
+.plan .btn{align-self:flex-start}
+
+.oferta{background:#0b4f57;color:#fff}
+.oferta .in{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.oferta h2{margin:0 0 .3em}
+.oferta .btn{background:#fff;color:#0c2a2f}
+
+.contacto .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+@media(max-width:760px){.contacto .in{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:12px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+textarea{min-height:96px;resize:vertical}
+#ok{display:none;background:var(--sea);border-radius:12px;padding:14px;font-size:15px}
+#ok a{font-weight:800;color:var(--mag)}
+.datos p{margin-bottom:.4em}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+footer .in{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+.wa{position:fixed;right:16px;bottom:16px;z-index:6;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.wa svg{width:30px;height:30px}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <a class="logo" href="#inicio"><i></i>Patagonia Code</a>
+  <div class="links">
+    <a href="#servicios">Servicios</a><a href="#rubros">Rubros</a><a href="#como">Cómo trabajamos</a><a href="#planes">Planes</a>
+  </div>
+  <a class="btn" href="#contacto">Pedí presupuesto</a>
+</div></nav>
+
+<header class="hero band" id="inicio"><div class="in">
+  <div>
+    <span class="tag">Webs y apps para comercios de Comodoro</span>
+    <h1>Tu negocio, en internet y con el stock en orden</h1>
+    <p class="lead">Hacemos páginas web, tiendas online y sistemas de control de stock a medida para comercios y emprendedores de Comodoro Rivadavia y Rada Tilly. Te atendemos en persona, hablamos claro y te dejamos todo funcionando.</p>
+    <div class="cta">
+      <a class="btn" href="#contacto">Quiero mi presupuesto gratis</a>
+      <a class="btn ghost" href="#rubros">Ver ejemplos por rubro</a>
+    </div>
+  </div>
+  <svg viewBox="0 0 640 470" role="img" aria-label="Ilustración: una laptop con una tienda de ropa online y un celular con una app de control de stock">
+    <defs>
+      <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+      <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23464b"/><stop offset="1" stop-color="#0c2a2f"/></linearGradient>
+    </defs>
+    <!-- contornos de mapa -->
+    <g fill="none" stroke="#0b4f57" stroke-opacity=".28" stroke-width="2">
+      <path d="M-20 420 C120 360 220 440 360 400 S560 330 680 380"/>
+      <path d="M-20 450 C130 395 240 470 380 430 S580 365 680 410"/>
+      <path d="M-20 60 C90 20 200 90 300 50 S520 10 680 60"/>
+    </g>
+    <path d="M40 440 C140 380 230 330 330 360 S520 300 600 250" fill="none" stroke="#0a7d76" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+    <!-- sombra -->
+    <ellipse cx="290" cy="418" rx="250" ry="16" fill="#0c2a2f" opacity=".14"/>
+    <!-- laptop -->
+    <rect x="70" y="70" width="440" height="290" rx="16" fill="url(#alu)"/>
+    <rect x="86" y="86" width="408" height="258" rx="6" fill="url(#scr)"/>
+    <path d="M30 360 H550 L530 400 Q526 408 516 408 H64 Q54 408 50 400 Z" fill="#23464b"/>
+    <path d="M30 360 H550 L548 366 H32 Z" fill="#5a7f84"/>
+    <rect x="250" y="362" width="80" height="6" rx="3" fill="#0c2a2f"/>
+    <!-- web tienda de ropa -->
+    <rect x="86" y="86" width="408" height="30" fill="#0c2a2f"/>
+    <circle cx="104" cy="101" r="6" fill="#0a7d76"/>
+    <rect x="116" y="96" width="70" height="10" rx="5" fill="#f7fbfa"/>
+    <rect x="360" y="96" width="34" height="10" rx="5" fill="#5a7f84"/><rect x="402" y="96" width="34" height="10" rx="5" fill="#5a7f84"/><rect x="444" y="96" width="34" height="10" rx="5" fill="#0a7d76"/>
+    <rect x="100" y="128" width="380" height="80" rx="8" fill="#cdeee8"/>
+    <text x="116" y="160" font-family="Overpass,sans-serif" font-weight="800" font-size="20" fill="#0c2a2f">Nueva temporada</text>
+    <text x="116" y="182" font-family="Overpass,sans-serif" font-size="12" fill="#0c2a2f">Envíos en el día a toda la ciudad</text>
+    <rect x="116" y="190" width="70" height="12" rx="6" fill="#0a7d76"/>
+    <!-- remera -->
+    <path d="M400 140 l18 -8 q8 8 22 0 l18 8 l10 22 l-14 6 v34 h-50 v-34 l-14 -6 z" fill="#0b4f57"/>
+    <path d="M418 132 q8 8 22 0" fill="none" stroke="#f7fbfa" stroke-width="2"/>
+    <!-- productos -->
+    <g font-family="Overpass,sans-serif" font-size="11" fill="#0c2a2f">
+      <rect x="100" y="220" width="118" height="88" rx="8" fill="#f7fbfa" stroke="#cfe3df"/>
+      <path d="M140 236 l10 -4 q6 5 14 0 l10 4 l6 12 l-8 3 v22 h-30 v-22 l-8 -3 z" fill="#0a7d76"/>
+      <text x="108" y="298">Remera algodón</text>
+      <rect x="231" y="220" width="118" height="88" rx="8" fill="#f7fbfa" stroke="#cfe3df"/>
+      <path d="M272 234 h36 l6 44 h-18 l-3 -26 l-3 26 h-18 z" fill="#0c2a2f"/>
+      <text x="239" y="298">Jean recto</text>
+      <rect x="362" y="220" width="118" height="88" rx="8" fill="#f7fbfa" stroke="#cfe3df"/>
+      <path d="M396 270 q0 -30 25 -36 q25 6 25 36 z" fill="#0b4f57"/><rect x="396" y="268" width="50" height="8" rx="3" fill="#083a40"/>
+      <text x="370" y="298">Campera</text>
+    </g>
+    <rect x="100" y="318" width="380" height="16" rx="4" fill="#e3efec"/>
+    <!-- celular -->
+    <g transform="translate(470 150) rotate(6)">
+      <rect x="0" y="0" width="150" height="290" rx="24" fill="#0c2a2f"/>
+      <rect x="8" y="8" width="134" height="274" rx="18" fill="#f7fbfa"/>
+      <rect x="55" y="14" width="40" height="8" rx="4" fill="#0c2a2f"/>
+      <text x="20" y="48" font-family="Overpass,sans-serif" font-weight="800" font-size="14" fill="#0c2a2f">Stock</text>
+      <rect x="20" y="58" width="110" height="22" rx="11" fill="#e3efec"/>
+      <g font-family="Overpass,sans-serif" font-size="10" fill="#0c2a2f">
+        <rect x="18" y="92" width="114" height="34" rx="8" fill="#ffffff" stroke="#cfe3df"/>
+        <text x="26" y="113">Remera M</text><text x="104" y="113" font-weight="800">24</text>
+        <rect x="18" y="132" width="114" height="34" rx="8" fill="#ffffff" stroke="#cfe3df"/>
+        <text x="26" y="153">Jean 42</text><text x="104" y="153" font-weight="800" fill="#0a7d76">2</text>
+        <rect x="18" y="172" width="114" height="34" rx="8" fill="#ffffff" stroke="#cfe3df"/>
+        <text x="26" y="193">Campera L</text><text x="104" y="193" font-weight="800">11</text>
+      </g>
+      <rect x="18" y="216" width="114" height="40" rx="10" fill="#0a7d76"/>
+      <text x="38" y="241" font-family="Overpass,sans-serif" font-weight="800" font-size="11" fill="#fff">Reponer 1 item</text>
+    </g>
+    <!-- pin -->
+    <g transform="translate(560 72)">
+      <ellipse cx="0" cy="54" rx="14" ry="4" fill="#0c2a2f" opacity=".2"/>
+      <path d="M0 52 C-22 26 -22 0 0 -4 C22 0 22 26 0 52 Z" fill="#0a7d76"/>
+      <circle cx="0" cy="16" r="8" fill="#f7fbfa"/>
+    </g>
+  </svg>
+</div></header>
+
+<section class="band" id="servicios"><div class="in">
+  <h2>Lo que hacemos por tu negocio</h2>
+  <p>Soluciones simples, pensadas para comercios reales: que te encuentren, que te compren y que sepas qué tenés en el depósito.</p>
+  <div class="grid" id="servs"></div>
+</div></section>
+
+<section class="band rubros" id="rubros" style="background:var(--sea)"><div class="in">
+  <h2>Ejemplos por rubro</h2>
+  <p>Elegí tu tipo de negocio y mirá lo que podemos armarte.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="rub" id="rub"></div>
+</div></section>
+
+<section class="band pasos" id="como"><div class="in">
+  <h2>Cómo trabajamos</h2>
+  <p style="opacity:.85">Sin vueltas ni palabras raras. Vos sabés de tu negocio, nosotros de la parte técnica.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band planes" id="planes"><div class="in">
+  <h2>Planes</h2>
+  <p>Cada negocio es distinto, así que te pasamos un presupuesto cerrado después de charlar. Estos son los puntos de partida.</p>
+  <div class="grid" id="plans"></div>
+</div></section>
+
+<section class="band oferta"><div class="in">
+  <div>
+    <h2>Precio de lanzamiento para los primeros 5 comercios</h2>
+    <p style="margin:0">Estamos arrancando y queremos mostrar trabajos reales de la zona. Si sos de los primeros, tenés descuento especial.</p>
+  </div>
+  <a class="btn" href="#contacto">Quiero el descuento</a>
+</div></section>
+
+<section class="band contacto" id="contacto"><div class="in">
+  <div class="datos">
+    <h2>Charlemos de tu negocio</h2>
+    <p>Contanos qué necesitás y te respondemos en el día con una idea y un presupuesto. También podemos pasar por tu local.</p>
+    <p><b>WhatsApp:</b> 297 475-4447</p>
+    <p><b>Instagram:</b> @patagoniacode</p>
+    <p><b>Zona:</b> Comodoro Rivadavia y Rada Tilly</p>
+    <p class="note">El Instagram es de ejemplo hasta que tengas el tuyo.</p>
+  </div>
+  <form id="f" novalidate>
+    <label for="n">Tu nombre<input id="n" name="n" autocomplete="name" required></label>
+    <label for="neg">Nombre y rubro del negocio<input id="neg" name="neg" placeholder="Ej: Moda Sofi, tienda de ropa"></label>
+    <label for="q">¿Qué necesitás?
+      <select id="q" name="q">
+        <option>Página web</option><option>Tienda online</option><option>Control de stock</option><option>Turnos online</option><option>No sé, quiero asesoramiento</option>
+      </select></label>
+    <label for="m">Contanos un poco más<textarea id="m" name="m"></textarea></label>
+    <button class="btn" type="submit">Enviar por WhatsApp</button>
+    <div id="ok" role="status"></div>
+  </form>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="in">
+  <span>Patagonia Code · Webs y apps para negocios locales</span>
+  <span>Hecho en Comodoro Rivadavia, Chubut</span>
+</div></footer>
+
+<a class="wa" href="https://wa.me/5492974754447" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+{
+const I={
+ web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg>',
+ cart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.5 11h11L21 7H6.5"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>',
+ box:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>',
+ cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+ pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+ tool:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>'
+};
+const servs=[
+ ['web','Página web','Tu vidriera en internet: quiénes son, qué venden, horarios, ubicación y botón de WhatsApp. Se ve perfecta en el celular.'],
+ ['cart','Tienda online','Catálogo con precios, carrito y pedidos por WhatsApp o pago con Mercado Pago. Vendés aunque el local esté cerrado.'],
+ ['box','Control de stock','App simple para cargar productos, registrar ventas y ver qué falta reponer. Desde la compu o el celular.'],
+ ['cal','Turnos online','Tus clientes reservan solos, con recordatorio automático. Ideal para peluquerías, estética y profesionales.'],
+ ['pin','Google y redes','Te dejamos bien en Google Maps y armamos tu perfil para que te encuentren cuando buscan en la zona.'],
+ ['tool','Mantenimiento','Cambios de precios, fotos nuevas y soporte cuando lo necesites. No te dejamos solo después de entregar.']
+];
+document.getElementById('servs').innerHTML=servs.map(s=>`<div class="card"><div class="ico">${I[s[0]]}</div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+
+const prods=(a)=>`<div class="prods">${a.map(p=>`<div class="prod"><b style="background:${p[2]}"></b>${p[0]}<br><strong>${p[1]}</strong></div>`).join('')}</div>`;
+const stock=(rows)=>`<table><thead><tr><th>Producto</th><th>Stock</th><th>Mínimo</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td class="${r[1]<=r[2]?'low':''}">${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table>`;
+const turnos=(rows)=>`<table><thead><tr><th>Hora</th><th>Cliente</th><th>Servicio</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table>`;
+const rub=[
+ {n:'Tienda de ropa',t:'Vendé por internet y sabé qué talles te quedan',l:['Tienda online con fotos, talles y colores','Pedidos directo a tu WhatsApp o pago con Mercado Pago','Stock por talle y color, con aviso cuando algo se agota','Sección de ofertas y nueva temporada'],
+  m:'Tienda Moda Sofi',h:prods([['Remera','$ 12.900','#0a7d76'],['Jean','$ 34.500','#0c2a2f'],['Campera','$ 59.900','#0b4f57']])},
+ {n:'Gastronomía',t:'Menú digital y pedidos sin teléfono ocupado',l:['Carta digital con QR para las mesas','Pedidos para retirar o delivery por WhatsApp','Precios que cambiás vos en un minuto','Control de insumos para no quedarte sin nada'],
+  m:'Pizzería Don Tito',h:prods([['Muzzarella','$ 11.000','#e3a33b'],['Empanadas x12','$ 18.000','#0b4f57'],['Fainá','$ 3.500','#e9c46a']])},
+ {n:'Ferretería y corralón',t:'Miles de artículos, ordenados',l:['Control de stock con código de barras','Lista de precios actualizable por porcentaje','Aviso de faltantes y pedido a proveedores','Catálogo web para que consulten antes de venir'],
+  m:'Ferretería El Tornillo',h:stock([['Tornillo 8x1"',340,100],['Cinta aisladora',6,10],['Pintura látex 4 L',12,5],['Mecha 6 mm',3,8]])},
+ {n:'Almacén y kiosco',t:'Ventas del día y faltantes a la vista',l:['Caja simple: registrá cada venta en segundos','Stock y vencimientos','Resumen diario de ventas y ganancia','Pedidos por WhatsApp para clientes del barrio'],
+  m:'Almacén La Esquina',h:stock([['Yerba 1 kg',18,10],['Leche entera',4,12],['Galletitas',30,10],['Aceite 1,5 L',2,6]])},
+ {n:'Peluquería y estética',t:'Agenda llena sin vivir pegado al celular',l:['Turnos online las 24 horas','Recordatorio automático al cliente','Lista de servicios y precios','Historial de cada cliente'],
+  m:'Estudio Bella',h:turnos([['10:00','Carla','Corte y brushing'],['11:30','Lucía','Color'],['14:00','Martín','Corte'],['15:00','Libre','']])},
+ {n:'Profesionales',t:'Una web seria que genera confianza',l:['Web con tus servicios y forma de contacto','Turnos o consultas online','Perfil en Google Maps con reseñas','Ideal para contadores, abogados, kinesiólogos, odontólogos'],
+  m:'Estudio contable',h:turnos([['9:00','Consulta','Monotributo'],['10:00','Consulta','Sueldos'],['11:00','Libre',''],['12:00','Consulta','Balance']])}
+];
+const tabs=document.getElementById('tabs'),box=document.getElementById('rub');
+tabs.innerHTML=rub.map((r,i)=>`<button role="tab" id="t${i}" aria-selected="${i?'false':'true'}">${r.n}</button>`).join('');
+const show=i=>{
+ const r=rub[i];
+ [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+ box.innerHTML=`<div><span class="pill">${r.n}</span><h3 style="font-size:clamp(22px,2.6vw,30px)">${r.t}</h3><ul>${r.l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn" href="#contacto">Quiero algo así</a></div>
+ <div><div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="body"><h3>${r.m}</h3>${r.h}</div></div><p class="note">Negocio, productos y precios de ejemplo.</p></div>`;
+};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.id.slice(1))});
+tabs.addEventListener('keydown',e=>{const c=[...tabs.children].findIndex(b=>b.getAttribute('aria-selected')==='true');let n=c;if(e.key==='ArrowRight')n=(c+1)%rub.length;else if(e.key==='ArrowLeft')n=(c-1+rub.length)%rub.length;else return;show(n);tabs.children[n].focus()});
+show(0);
+
+const steps=[
+ ['Charlamos','Te escuchamos (en tu local o por WhatsApp) y entendemos cómo trabajás.'],
+ ['Presupuesto cerrado','Te pasamos qué incluye, cuánto sale y en cuánto tiempo está. Sin sorpresas.'],
+ ['Lo armamos','Te mostramos avances y ajustamos hasta que te guste.'],
+ ['Te lo dejamos andando','Lo publicamos, te enseñamos a usarlo y seguimos disponibles.']
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><div class="dot"></div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+
+const plans=[
+ ['Presencia','','Para que te encuentren',['Web de una página, adaptada a celular','Botón de WhatsApp y mapa','Perfil de Google Maps','Lista en 7 a 10 días']],
+ ['Tienda online','Más elegido','Para vender por internet',['Todo lo de Presencia','Catálogo con fotos y precios','Pedidos por WhatsApp o Mercado Pago','Capacitación para cargar productos']],
+ ['Sistema a medida','','Para ordenar el negocio',['Control de stock, ventas o turnos','Usuarios para tus empleados','Reportes simples','Soporte mensual opcional']]
+];
+document.getElementById('plans').innerHTML=plans.map(p=>`<div class="card plan ${p[1]?'top':''}"><span class="lbl">${p[1]}</span><h3 style="font-size:26px;margin-bottom:4px">${p[0]}</h3><p>${p[2]}</p><ul>${p[3].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ${p[1]?'':'ghost'}" href="#contacto">Consultar precio</a></div>`).join('');
+
+const WA='5492974754447';
+document.getElementById('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const ok=document.getElementById('ok');
+ if(!v('n')){document.getElementById('n').focus();ok.style.display='block';ok.textContent='Poné tu nombre así sabemos con quién hablamos.';return}
+ const txt=`Hola! Soy ${v('n')}${v('neg')?' de '+v('neg'):''}. Me interesa: ${v('q')}. ${v('m')}`;
+ const url='https://wa.me/'+WA+'?text='+encodeURIComponent(txt);
+ ok.style.display='block';ok.innerHTML='';
+ const a=document.createElement('a');a.href=url;a.textContent='Tocá acá para abrir WhatsApp con tu mensaje listo';
+ ok.append(a);
+});
+}
+</script>
+</body>
+</html>
