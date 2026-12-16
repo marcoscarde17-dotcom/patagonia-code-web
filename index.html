@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patagonia Code: webs y apps</title>
-<meta name="claude:search" content="Landing page de una agencia que hace páginas web, tiendas online y apps de control de stock para negocios locales. Muestra servicios, ejemplos por rubro (ropa, gastronomía, ferretería, almacén, estética, profesionales), cómo se trabaja, planes y un botón de contacto por WhatsApp. Estilo de mapa con verde azulado y petróleo, con maquetas ilustradas de una tienda online y una app de stock.">
+<meta name="claude:search" content="Landing page de una agencia que hace páginas web, tiendas online y apps de control de stock para negocios locales. Muestra servicios, ejemplos por rubro (ropa, gastronomía, ferretería, almacén, estética, profesionales), cómo se trabaja, planes y un botón de contacto por WhatsApp. Estilo de mapa con verde azulado y petróleo, con acentos coral y amarillo, con maquetas ilustradas de una tienda online y una app de stock.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --sea:light-dark(#cdeee8,#0f3a3d);--land:light-dark(#f7fbfa,#0a1f22);--ink:light-dark(#0c2a2f,#e6f4f2);--alert:light-dark(#d9442b,#ff8a70);
---brown:light-dark(#0b4f57,#5fd3c6);--mag:#0a7d76;--card:light-dark(#ffffff,#10302f);--line:light-dark(#cfe3df,#1d4a4f);--soft:light-dark(#43605f,#a6c7c3)}
+--brown:light-dark(#0b4f57,#5fd3c6);--mag:#0a7d76;--card:light-dark(#ffffff,#10302f);--line:light-dark(#cfe3df,#1d4a4f);--soft:light-dark(#43605f,#a6c7c3);--coral:#ff7a59;--sun:#ffd166;--coralbg:light-dark(#ffe3da,#3a2420);--sunbg:light-dark(#fff1cc,#3a3320)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -29,11 +29,11 @@ p{margin:0 0 1em;max-width:65ch}
 nav{position:sticky;top:0;z-index:5;background:var(--land);border-bottom:1px solid var(--line)}
 nav .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
 .logo{font-weight:800;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
-.logo i{width:14px;height:14px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--mag);display:inline-block}
+.logo i{width:14px;height:14px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--coral);display:inline-block}
 nav .links{display:flex;gap:18px;flex-wrap:wrap}
 nav .links a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
 nav .links a:hover{color:var(--brown)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--mag);color:#fff;font-weight:800;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--coral);color:#2b1008;font-weight:800;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
 .btn:hover{filter:brightness(1.08)}
 .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
 .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
@@ -53,6 +53,8 @@ nav .links a:hover{color:var(--brown)}
 .card ul{margin:10px 0 0;padding-left:18px;font-size:15px;color:var(--soft)}
 .ico{width:44px;height:44px;border-radius:12px;background:var(--sea);display:grid;place-items:center;margin-bottom:14px;color:var(--brown)}
 .ico svg{width:24px;height:24px}
+.card:nth-child(3n+2) .ico{background:var(--coralbg);color:light-dark(#c2410c,#ff9a7d)}.card:nth-child(3n) .ico{background:var(--sunbg);color:light-dark(#8a5a00,#ffd166)}
+.tag{border-color:var(--coral)}.tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--coral);margin-right:8px;vertical-align:middle}
 
 .rubros{background:var(--land)}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px}
@@ -81,22 +83,22 @@ nav .links a:hover{color:var(--brown)}
 @media(max-width:860px){.pasos .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
 @media(max-width:480px){.pasos .steps{grid-template-columns:minmax(0,1fr)}}
 .step{padding:0 18px 0 0;position:relative}
-.step .dot{width:22px;height:22px;border-radius:50%;background:var(--mag);border:4px solid var(--land);margin-bottom:14px;position:relative;z-index:1}
+.step .dot{width:22px;height:22px;border-radius:50%;background:var(--coral);border:4px solid var(--land);margin-bottom:14px;position:relative;z-index:1}
 .step:not(:last-child)::after{content:"";position:absolute;top:10px;left:22px;right:0;border-top:3px dashed var(--brown)}
 @media(max-width:860px){.step::after{display:none}}
 .step p{font-size:16px;opacity:.85}
 
 .planes .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
 .plan{display:flex;flex-direction:column}
-.plan.top{border:3px solid var(--mag)}
-.plan .lbl{color:var(--mag);font-weight:800;font-size:14px;min-height:1.4em}
+.plan.top{border:3px solid var(--coral)}
+.plan .lbl{font-weight:800;font-size:14px;min-height:1.6em;align-self:flex-start}.plan.top .lbl{background:var(--sun);color:#2b2208;border-radius:999px;padding:2px 12px}
 .plan ul{flex:1;margin-bottom:18px}
 .plan .btn{align-self:flex-start}
 
 .oferta{background:#0b4f57;color:#fff}
 .oferta .in{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .oferta h2{margin:0 0 .3em}
-.oferta .btn{background:#fff;color:#0c2a2f}
+.oferta .btn{background:var(--sun);color:#2b2208}
 
 .contacto .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
 @media(max-width:760px){.contacto .in{grid-template-columns:minmax(0,1fr)}}
@@ -144,7 +146,7 @@ footer .in{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
       <path d="M-20 450 C130 395 240 470 380 430 S580 365 680 410"/>
       <path d="M-20 60 C90 20 200 90 300 50 S520 10 680 60"/>
     </g>
-    <path d="M40 440 C140 380 230 330 330 360 S520 300 600 250" fill="none" stroke="#0a7d76" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+    <path d="M40 440 C140 380 230 330 330 360 S520 300 600 250" fill="none" stroke="#ff7a59" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
     <!-- sombra -->
     <ellipse cx="290" cy="418" rx="250" ry="16" fill="#0c2a2f" opacity=".14"/>
     <!-- laptop -->
@@ -155,20 +157,20 @@ footer .in{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
     <rect x="250" y="362" width="80" height="6" rx="3" fill="#0c2a2f"/>
     <!-- web tienda de ropa -->
     <rect x="86" y="86" width="408" height="30" fill="#0c2a2f"/>
-    <circle cx="104" cy="101" r="6" fill="#0a7d76"/>
+    <circle cx="104" cy="101" r="6" fill="#ff7a59"/>
     <rect x="116" y="96" width="70" height="10" rx="5" fill="#f7fbfa"/>
-    <rect x="360" y="96" width="34" height="10" rx="5" fill="#5a7f84"/><rect x="402" y="96" width="34" height="10" rx="5" fill="#5a7f84"/><rect x="444" y="96" width="34" height="10" rx="5" fill="#0a7d76"/>
+    <rect x="360" y="96" width="34" height="10" rx="5" fill="#5a7f84"/><rect x="402" y="96" width="34" height="10" rx="5" fill="#5a7f84"/><rect x="444" y="96" width="34" height="10" rx="5" fill="#ff7a59"/>
     <rect x="100" y="128" width="380" height="80" rx="8" fill="#cdeee8"/>
     <text x="116" y="160" font-family="Overpass,sans-serif" font-weight="800" font-size="20" fill="#0c2a2f">Nueva temporada</text>
     <text x="116" y="182" font-family="Overpass,sans-serif" font-size="12" fill="#0c2a2f">Envíos en el día a toda la ciudad</text>
-    <rect x="116" y="190" width="70" height="12" rx="6" fill="#0a7d76"/>
+    <rect x="116" y="190" width="70" height="12" rx="6" fill="#ff7a59"/>
     <!-- remera -->
     <path d="M400 140 l18 -8 q8 8 22 0 l18 8 l10 22 l-14 6 v34 h-50 v-34 l-14 -6 z" fill="#0b4f57"/>
     <path d="M418 132 q8 8 22 0" fill="none" stroke="#f7fbfa" stroke-width="2"/>
     <!-- productos -->
     <g font-family="Overpass,sans-serif" font-size="11" fill="#0c2a2f">
       <rect x="100" y="220" width="118" height="88" rx="8" fill="#f7fbfa" stroke="#cfe3df"/>
-      <path d="M140 236 l10 -4 q6 5 14 0 l10 4 l6 12 l-8 3 v22 h-30 v-22 l-8 -3 z" fill="#0a7d76"/>
+      <path d="M140 236 l10 -4 q6 5 14 0 l10 4 l6 12 l-8 3 v22 h-30 v-22 l-8 -3 z" fill="#ff7a59"/>
       <text x="108" y="298">Remera algodón</text>
       <rect x="231" y="220" width="118" height="88" rx="8" fill="#f7fbfa" stroke="#cfe3df"/>
       <path d="M272 234 h36 l6 44 h-18 l-3 -26 l-3 26 h-18 z" fill="#0c2a2f"/>
@@ -189,17 +191,17 @@ footer .in{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
         <rect x="18" y="92" width="114" height="34" rx="8" fill="#ffffff" stroke="#cfe3df"/>
         <text x="26" y="113">Remera M</text><text x="104" y="113" font-weight="800">24</text>
         <rect x="18" y="132" width="114" height="34" rx="8" fill="#ffffff" stroke="#cfe3df"/>
-        <text x="26" y="153">Jean 42</text><text x="104" y="153" font-weight="800" fill="#0a7d76">2</text>
+        <text x="26" y="153">Jean 42</text><text x="104" y="153" font-weight="800" fill="#e5533a">2</text>
         <rect x="18" y="172" width="114" height="34" rx="8" fill="#ffffff" stroke="#cfe3df"/>
         <text x="26" y="193">Campera L</text><text x="104" y="193" font-weight="800">11</text>
       </g>
-      <rect x="18" y="216" width="114" height="40" rx="10" fill="#0a7d76"/>
+      <rect x="18" y="216" width="114" height="40" rx="10" fill="#ff7a59"/>
       <text x="38" y="241" font-family="Overpass,sans-serif" font-weight="800" font-size="11" fill="#fff">Reponer 1 item</text>
     </g>
     <!-- pin -->
     <g transform="translate(560 72)">
       <ellipse cx="0" cy="54" rx="14" ry="4" fill="#0c2a2f" opacity=".2"/>
-      <path d="M0 52 C-22 26 -22 0 0 -4 C22 0 22 26 0 52 Z" fill="#0a7d76"/>
+      <path d="M0 52 C-22 26 -22 0 0 -4 C22 0 22 26 0 52 Z" fill="#ff7a59"/>
       <circle cx="0" cy="16" r="8" fill="#f7fbfa"/>
     </g>
   </svg>
@@ -292,7 +294,7 @@ const stock=(rows)=>`<table><thead><tr><th>Producto</th><th>Stock</th><th>Mínim
 const turnos=(rows)=>`<table><thead><tr><th>Hora</th><th>Cliente</th><th>Servicio</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table>`;
 const rub=[
  {n:'Tienda de ropa',t:'Vendé por internet y sabé qué talles te quedan',l:['Tienda online con fotos, talles y colores','Pedidos directo a tu WhatsApp o pago con Mercado Pago','Stock por talle y color, con aviso cuando algo se agota','Sección de ofertas y nueva temporada'],
-  m:'Tienda Moda Sofi',h:prods([['Remera','$ 12.900','#0a7d76'],['Jean','$ 34.500','#0c2a2f'],['Campera','$ 59.900','#0b4f57']])},
+  m:'Tienda Moda Sofi',h:prods([['Remera','$ 12.900','#ff7a59'],['Jean','$ 34.500','#0c2a2f'],['Campera','$ 59.900','#ffd166']])},
  {n:'Gastronomía',t:'Menú digital y pedidos sin teléfono ocupado',l:['Carta digital con QR para las mesas','Pedidos para retirar o delivery por WhatsApp','Precios que cambiás vos en un minuto','Control de insumos para no quedarte sin nada'],
   m:'Pizzería Don Tito',h:prods([['Muzzarella','$ 11.000','#e3a33b'],['Empanadas x12','$ 18.000','#0b4f57'],['Fainá','$ 3.500','#e9c46a']])},
  {n:'Ferretería y corralón',t:'Miles de artículos, ordenados',l:['Control de stock con código de barras','Lista de precios actualizable por porcentaje','Aviso de faltantes y pedido a proveedores','Catálogo web para que consulten antes de venir'],
